@@ -1,6 +1,7 @@
 # 📸 AnaApp
 
 A mobile application built with React Native and Expo that allows you to read and view photos directly from a USB drive when connected to your phone. Perfect for analog cameras and other devices that store photos on external storage.
+The camera used: [Camera](https://www.amazon.es/dp/B0FFZM2RLV)
 
 ## ✨ Features
 
